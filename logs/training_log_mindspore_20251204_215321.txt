@@ -1,0 +1,74 @@
+训练开始时间: 2025-12-04 21:53:21
+日志文件: logs\training_log_mindspore_20251204_215321.txt
+============================================================
+加载tokenizer...
+Tokenizer加载成功!
+加载数据...
+加载新闻主题数据: 100 条
+加载新闻文档数据: 36 条
+训练集大小: 100
+验证集大小: 50
+测试集大小: 100
+计算类别权重...
+Intent标签分布: {'Political_interest': 0, 'Economic_interest': 0, 'Psychological_fulfillment': 0, 'Public_interest': 0}
+增强后Intent类别权重: {'Political_interest': '1.00', 'Economic_interest': '1.00', 'Psychological_fulfillment': '1.00', 'Public_interest': '1.00'}
+创建训练数据集...
+加载了 10 个ID到帖子的映射
+加载了 10 个帖子数据
+
+=== 训练集数据分布分析 ===
+Stance分布: {nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1}
+Intent标签分布: {'Political_interest': 0, 'Economic_interest': 0, 'Psychological_fulfillment': 0, 'Public_interest': 0}
+前5个Intent组合: [('nan', 100)]
+Psychological_fulfillment样本数: 0 (占比: 0.00%)
+Fairness分布: {nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1}
+Harmfulness分布: {nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1, nan: 1}
+评论数据覆盖: 0/100 (0.00%)
+创建验证数据集...
+加载了 10 个ID到帖子的映射
+加载了 10 个帖子数据
+
+=== 验证集数据分布分析 ===
+Stance分布: {'Neither': 35, 'Against': 10, 'Favor': 5}
+Intent标签分布: {'Political_interest': 31, 'Economic_interest': 27, 'Psychological_fulfillment': 12, 'Public_interest': 17}
+前5个Intent组合: [('Political_interest&Economic_interest', 18), ('Public_interest', 12), ('Political_interest&Psychological_fulfillment', 8), ('Economic_interest&Public_interest', 3), ('Economic_interest&Psychological_fulfillment', 2)]
+Psychological_fulfillment样本数: 12 (占比: 24.00%)
+Fairness分布: {'Fairness': 22, 'Tinted': 28}
+Harmfulness分布: {'Unharmful': 27, 'Harmful': 23}
+评论数据覆盖: 0/50 (0.00%)
+训练集batch数量: 7
+验证集batch数量: 4
+加载BERT模型...
+BERT模型加载成功!
+创建Fourteen版DMINT模型...
+Fourteen版DMINT模型创建成功!
+
+开始Fourteen版DMINT模型训练，总轮数: 10
+训练过程中出错: The parameters number of the function is 2, but the number of provided arguments is 6.
+FunctionGraph ID : mindspore_nn_wrap_cell_wrapper_WithLossCell_construct_5
+NodeInfo: In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:124~126, 4~40
+    def construct(self, data, label):
+
+----------------------------------------------------
+- C++ Call Stack: (For framework developers)
+----------------------------------------------------
+mindspore\ccsrc\pipeline\jit\ps\static_analysis\stack_frame.cc:98 mindspore::abstract::StackFrame::DoJump
+
+----------------------------------------------------
+- The Traceback of Net Construct Code:
+----------------------------------------------------
+# 0 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:428~429, 8~46
+        if not self.sense_flag:
+# 1 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:429, 19~46
+            return self._no_sens_impl(*inputs)
+                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+# 2 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:449~450, 8~95
+        if self.use_graceful_exit:
+# 3 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:452~456, 8~45
+        if self.return_grad:
+# 4 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:446, 15~36
+        loss = self.network(*inputs)
+               ^~~~~~~~~~~~~~~~~~~~~
+ (See file 'C:\Users\Administrator\Desktop\AINEW\check919\rank_0\om/analyze_fail.ir' for more details. Get instructions about `analyze_fail.ir` at https://www.mindspore.cn/search?inputValue=analyze_fail.ir)
+============================================================
+训练结束时间: 2025-12-04 21:53:29

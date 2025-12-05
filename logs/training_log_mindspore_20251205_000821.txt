@@ -1,0 +1,74 @@
+训练开始时间: 2025-12-05 00:08:21
+日志文件: logs\training_log_mindspore_20251205_000821.txt
+============================================================
+加载tokenizer...
+Tokenizer加载成功!
+加载数据...
+加载新闻主题数据: 12959 条
+加载新闻文档数据: 12959 条
+训练集大小: 12259
+验证集大小: 500
+测试集大小: 200
+计算类别权重...
+Intent标签分布: {'Political_interest': 7847, 'Economic_interest': 6398, 'Psychological_fulfillment': 3043, 'Public_interest': 3892}
+增强后Intent类别权重: {'Political_interest': '0.39', 'Economic_interest': '0.48', 'Psychological_fulfillment': '1.01', 'Public_interest': '0.79'}
+创建训练数据集...
+加载了 12959 个ID到帖子的映射
+加载了 32283 个帖子数据
+
+=== 训练集数据分布分析 ===
+Stance分布: {'Neither': 9148, 'Against': 2473, 'Favor': 638}
+Intent标签分布: {'Political_interest': 7847, 'Economic_interest': 6398, 'Psychological_fulfillment': 3043, 'Public_interest': 3892}
+前5个Intent组合: [('Political_interest&Economic_interest', 4425), ('Public_interest', 2432), ('Political_interest&Psychological_fulfillment', 2348), ('Economic_interest&Public_interest', 772), ('Economic_interest', 622)]
+Psychological_fulfillment样本数: 3043 (占比: 24.82%)
+Fairness分布: {'Tinted': 7840, 'Fairness': 4419}
+Harmfulness分布: {'Harmful': 4911, 'Unharmful': 7348}
+评论数据覆盖: 12259/12259 (100.00%)
+创建验证数据集...
+加载了 12959 个ID到帖子的映射
+加载了 32283 个帖子数据
+
+=== 验证集数据分布分析 ===
+Stance分布: {'Neither': 391, 'Against': 87, 'Favor': 22}
+Intent标签分布: {'Political_interest': 298, 'Economic_interest': 249, 'Psychological_fulfillment': 121, 'Public_interest': 174}
+前5个Intent组合: [('Political_interest&Economic_interest', 168), ('Public_interest', 120), ('Political_interest&Psychological_fulfillment', 93), ('Economic_interest&Public_interest', 33), ('Economic_interest', 26)]
+Psychological_fulfillment样本数: 121 (占比: 24.20%)
+Fairness分布: {'Fairness': 199, 'Tinted': 301}
+Harmfulness分布: {'Unharmful': 312, 'Harmful': 188}
+评论数据覆盖: 500/500 (100.00%)
+训练集batch数量: 767
+验证集batch数量: 32
+加载BERT模型...
+BERT模型加载成功!
+创建Fourteen版DMINT模型...
+Fourteen版DMINT模型创建成功!
+
+开始Fourteen版DMINT模型训练，总轮数: 10
+训练过程中出错: The parameters number of the function is 2, but the number of provided arguments is 6.
+FunctionGraph ID : mindspore_nn_wrap_cell_wrapper_WithLossCell_construct_5
+NodeInfo: In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:124~126, 4~40
+    def construct(self, data, label):
+
+----------------------------------------------------
+- C++ Call Stack: (For framework developers)
+----------------------------------------------------
+mindspore\ccsrc\pipeline\jit\ps\static_analysis\stack_frame.cc:98 mindspore::abstract::StackFrame::DoJump
+
+----------------------------------------------------
+- The Traceback of Net Construct Code:
+----------------------------------------------------
+# 0 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:428~429, 8~46
+        if not self.sense_flag:
+# 1 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:429, 19~46
+            return self._no_sens_impl(*inputs)
+                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+# 2 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:449~450, 8~95
+        if self.use_graceful_exit:
+# 3 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:452~456, 8~45
+        if self.return_grad:
+# 4 In file C:\Users\Administrator\anaconda3\envs\dmint_mindspore\lib\site-packages\mindspore\nn\wrap\cell_wrapper.py:446, 15~36
+        loss = self.network(*inputs)
+               ^~~~~~~~~~~~~~~~~~~~~
+ (See file 'C:\Users\Administrator\Desktop\AINEW\check919\rank_0\om/analyze_fail.ir' for more details. Get instructions about `analyze_fail.ir` at https://www.mindspore.cn/search?inputValue=analyze_fail.ir)
+============================================================
+训练结束时间: 2025-12-05 00:14:19

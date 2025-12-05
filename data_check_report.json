@@ -1,0 +1,18 @@
+{
+  "check_timestamp": "2025-10-16T09:13:33.268781",
+  "data_directory": "C:\\Users\\LHTBS\\Desktop\\check919\\data",
+  "results": {
+    "directory_structure": {
+      "existing_files": [
+        "train.csv",
+        "val.csv",
+        "test1.csv",
+        "news_topic1.json",
+        "news_docs.json"
+      ],
+      "missing_files": []
+    },
+    "csv_files": {
+      "train": {
+        "status": "success",
+        "data": 
